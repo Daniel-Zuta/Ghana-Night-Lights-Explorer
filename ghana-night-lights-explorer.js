@@ -8,7 +8,6 @@
  *              and GHSL population data.
  * 
  * Author: Daniel Zuta
- * Date: January 2025
  * 
  * Data Sources:
  *   - VIIRS Day/Night Band Monthly Composites (NOAA)
